@@ -3,19 +3,19 @@ import React, { useState, useRef,useEffect } from 'react'
 
     const tracks=[
         {id:1 , title:"Merry-Christmas",artist:"United-States-Marine-Band",
-                src:'/tracks/United-States-Marine-Band-We-Wish-You-a-Merry-Christmas.mp3'},
+                src:`${import.meta.env.BASE_URL}tracks/United-States-Marine-Band-We-Wish-You-a-Merry-Christmas.mp3`},
         {id:2 , title:"Merry-Christmas",artist:"YuraSoop",
-                src:'/tracks/YuraSoop-Christmas-Background.mp3'},
+                src:`${import.meta.env.BASE_URL}tracks/YuraSoop-Christmas-Background.mp3`},
         {id:3, title:"Synth Wave" ,artist:"HoliznaCCo", 
-                src:'/tracks/HoliznaCC0-Auld-Lang-Syne-Synth-Wave.mp3'},
+                src:`${import.meta.env.BASE_URL}tracks/HoliznaCC0-Auld-Lang-Syne-Synth-Wave.mp3`},
         {id:4 , title:"Synth Wave",artist:"HoliznaCCo",
-                src:'/tracks/HoliznaCCo-God-Rest-Ye-Merry-Gentlemen-Synth-Wave.mp3'},
+                src:`${import.meta.env.BASE_URL}tracks/HoliznaCCo-God-Rest-Ye-Merry-Gentlemen-Synth-Wave.mp3`},
         {id:5 , title:"Synth Wave",artist:"HoliznaCCo",
-                src:'/tracks/HoliznaCC0-Joy-To-The-World-Synth-Wave.mp3'},
+                src:`${import.meta.env.BASE_URL}tracks/HoliznaCC0-Joy-To-The-World-Synth-Wave.mp3`},
         {id:6 , title:"Synth Wave",artist:"HoliznaCCo",
-                src:'/tracks/HoliznaCC0-The-First-Noel-Synth-Wave.mp3'},
+                src:`${import.meta.env.BASE_URL}tracks/HoliznaCC0-The-First-Noel-Synth-Wave.mp3`},
         {id:7 , title:"Synth Wave",artist:"HoliznaCCo",
-                src:'/tracks/HoliznaCC0-We-Three-Kings-Synt-Wave.mp3'}
+                src:`${import.meta.env.BASE_URL}tracks/HoliznaCC0-We-Three-Kings-Synt-Wave.mp3`}
 
     ]
 export const Player=()=>{
@@ -134,7 +134,8 @@ export const Player=()=>{
          <h1>The Vibe Player</h1>
         
             <div className='img-div'>
-                <img src="/image/download.jpg" className='song-img' alt={`${track.title} cover`} ></img>
+                <img src={`${import.meta.env.BASE_URL}image/download.jpg`} className="song-img" />
+               
             </div>
             <div className='btn'>
                 <audio ref={audioRef} src={track.src} ></audio>        
